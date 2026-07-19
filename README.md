@@ -1,5 +1,5 @@
 def remove_empty_strings(items):
-    retur [item for item in items if item.strip()]
+    return [item for item in items if item.strip()]
 
 
 if __name__ == "__main__":
